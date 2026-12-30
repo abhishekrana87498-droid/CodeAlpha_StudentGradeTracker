@@ -1,0 +1,6 @@
+out/
+out-test/
+data/
+lib/*.jar
+sources.txt
+*.class

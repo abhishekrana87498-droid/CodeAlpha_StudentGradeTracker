@@ -1,0 +1,179 @@
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\config\DataAccessException.java:4: warning: [serial] serializable class DataAccessException has no definition of serialVersionUID
+public class DataAccessException extends RuntimeException {
+       ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\service\ValidationException.java:4: warning: [serial] serializable class ValidationException has no definition of serialVersionUID
+public class ValidationException extends RuntimeException {
+       ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\AppFrame.java:26: warning: [serial] serializable class AppFrame.Sidebar has no definition of serialVersionUID
+    private final class Sidebar extends JPanel {
+                  ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\AppFrame.java:59: warning: [serial] serializable class LogoMark has no definition of serialVersionUID
+    private static final class LogoMark extends JComponent {
+                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\AppFrame.java:76: warning: [serial] serializable class Overlay has no definition of serialVersionUID
+    private static final class Overlay extends JComponent {
+                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\AppFrame.java:12: warning: [serial] serializable class AppFrame has no definition of serialVersionUID
+public final class AppFrame extends JFrame {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\AppFrame.java:15: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Map<String, JButton> nav = new LinkedHashMap<>();
+                                       ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\AppFrame.java:18: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private List<CommandPalette.Action> actions = List.of();
+                                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\admin\AdminPage.java:12: warning: [serial] serializable class AdminPage has no definition of serialVersionUID
+public final class AdminPage extends JPanel {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\admin\AdminPage.java:15: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final AuthService auth;
+                              ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\admin\AdminPage.java:16: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final User actor;
+                       ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\admin\AdminPage.java:18: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private List<User> current = List.of();
+                       ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\analytics\AnalyticsPage.java:15: warning: [serial] serializable class AnalyticsPage has no definition of serialVersionUID
+public final class AnalyticsPage extends JScrollPane {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\analytics\AnalyticsPage.java:18: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final AnalyticsService analytics;
+                                   ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:33: warning: [serial] serializable class Animated has no definition of serialVersionUID
+    public abstract static class Animated extends JPanel {
+                           ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:55: warning: [serial] serializable class Bars has no definition of serialVersionUID
+    public static final class Bars extends Animated {
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:57: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Map<String, Integer> data = Map.of();
+                                     ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:105: warning: [serial] serializable class Rows has no definition of serialVersionUID
+    public static final class Rows extends Animated {
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:106: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private List<KpiSnapshot.Ranked> rows = List.of();
+                                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:130: warning: [serial] serializable class Ring has no definition of serialVersionUID
+    public static final class Ring extends Animated {
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:204: warning: [deprecation] size() in Component has been deprecated
+            int d = size(), x = 14, y = (h - d) / 2, ly = Math.max(24, (h - data.size() * 24) / 2 + 12);
+                    ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:204: error: incompatible types: Dimension cannot be converted to int
+            int d = size(), x = 14, y = (h - d) / 2, ly = Math.max(24, (h - data.size() * 24) / 2 + 12);
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:165: warning: [serial] serializable class Donut has no definition of serialVersionUID
+    public static final class Donut extends Animated {
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:166: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private Map<String, Integer> data = Map.of();
+                                     ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:241: warning: [serial] serializable class Line has no definition of serialVersionUID
+    public static final class Line extends Animated {
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:242: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private List<KpiSnapshot.Ranked> points = List.of();
+                                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:289: warning: [serial] serializable class Radar has no definition of serialVersionUID
+    public static final class Radar extends Animated {
+                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Charts.java:290: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+        private List<KpiSnapshot.Ranked> axes = List.of();
+                                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Card.java:10: warning: [serial] serializable class Card has no definition of serialVersionUID
+public class Card extends JPanel {
+       ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\auth\LoginFrame.java:11: warning: [serial] serializable class LoginFrame has no definition of serialVersionUID
+public final class LoginFrame extends JFrame {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Avatar.java:7: warning: [serial] serializable class Avatar has no definition of serialVersionUID
+public final class Avatar extends JComponent {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\Confetti.java:11: warning: [serial] serializable class Confetti has no definition of serialVersionUID
+public final class Confetti extends JComponent {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\common\HoverTable.java:11: warning: [serial] serializable class HoverTable has no definition of serialVersionUID
+public final class HoverTable extends JTable {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:31: warning: [serial] serializable class Page has no definition of serialVersionUID
+    private static final class Page extends JPanel implements Scrollable {
+                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:16: warning: [serial] serializable class DashboardPage has no definition of serialVersionUID
+public final class DashboardPage extends JScrollPane {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:43: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Supplier<KpiSnapshot> loader;
+                                        ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:44: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Supplier<Boolean> seeder;
+                                    ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:46: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Kpi total = new Kpi("Total students", Theme.accent(), "students"), average = new Kpi("Class average", Theme.INFO, "analytics"),
+                      ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:46: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Kpi total = new Kpi("Total students", Theme.accent(), "students"), average = new Kpi("Class average", Theme.INFO, "analytics"),
+                                                                                     ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:47: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+            highest = new Kpi("Highest score", Theme.GOOD, "star"), lowest = new Kpi("Lowest score", Theme.ORANGE, "down"), passRate = new Kpi("Pass rate", new Color(0x9333EA), "check");
+            ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:47: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+            highest = new Kpi("Highest score", Theme.GOOD, "star"), lowest = new Kpi("Lowest score", Theme.ORANGE, "down"), passRate = new Kpi("Pass rate", new Color(0x9333EA), "check");
+                                                                    ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\dashboard\DashboardPage.java:47: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+            highest = new Kpi("Highest score", Theme.GOOD, "star"), lowest = new Kpi("Lowest score", Theme.ORANGE, "down"), passRate = new Kpi("Pass rate", new Color(0x9333EA), "check");
+                                                                                                                            ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:18: warning: [serial] serializable class GradesPage has no definition of serialVersionUID
+public final class GradesPage extends JPanel {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:21: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final StudentService students;
+                                 ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:22: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final GradebookService gradebook;
+                                   ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:23: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final MarkService marks;
+                              ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:24: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final SubjectService subjects;
+                                 ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:26: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Runnable onChanged;
+                           ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:27: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private Data data = new Data(List.of(), List.of(), Map.of());
+                 ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\grades\GradesPage.java:28: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Set<String> dirty = new HashSet<>();
+                              ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:329: warning: [serial] serializable class Banner has no definition of serialVersionUID
+    private static final class Banner extends JPanel {
+                         ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:28: warning: [serial] serializable class StudentsPage has no definition of serialVersionUID
+public final class StudentsPage extends JPanel {
+             ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:31: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final AnalyticsService analytics;
+                                   ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:32: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final StudentService students;
+                                 ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:33: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final GradebookService gradebook;
+                                   ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:34: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final MarkService marks;
+                              ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:35: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final UndoManager undo;
+                              ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:37: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private final Runnable onChanged;
+                           ^
+D:\CodeAlpha_StudentTracker\src\main\java\com\codealpha\gradetracker\view\students\StudentsPage.java:38: warning: [serial] non-transient instance field of a serializable class declared with a non-serializable type
+    private Data data = new Data(List.of(), List.of(), Map.of());
+                 ^
+1 error
+58 warnings
